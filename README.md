@@ -46,11 +46,13 @@ Bachelor of Computing Science and working as a Backend/DevOps developers in Rest
 - [Java Projects](https://github.com/stars/DiogoRodriguees/lists/java-projects)
 - [GO Projects](https://github.com/stars/DiogoRodriguees/lists/go-projects)
 
-### Technologies of domain
-[![My Skills](https://skillicons.dev/icons?i=ubuntu,typescript,nestjs,react,next,postgres,docker,kubernetes,redis,git,rabbitmq&perline=11)](https://skillicons.dev)
+### Technologies of core
+[![My Skills](https://skillicons.dev/icons?i=aws,terraform,typescript,golang,postgres,mongodb,ubuntu&perline=11)](https://skillicons.dev)
 
-### Technologies of interested
-[![My Skills](https://skillicons.dev/icons?i=aws,golang,python,bash,terraform,mongodb,java,spring&perline=11)](https://skillicons.dev)
+
+### Technologies of staff
+[![My Skills](https://skillicons.dev/icons?i=nestjs,react,next,docker,kubernetes,redis,git,rabbitmq,python,bash,java,spring&perline=11)](https://skillicons.dev)
+
 ### Github Analysis
 
 <a href="https://github.com/DiogoRodriguees">
